@@ -1,2 +1,4 @@
 /build/
 src/main/java/db.properties 
+config.bat
+node_modules
